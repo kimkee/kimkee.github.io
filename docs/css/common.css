@@ -1,7 +1,7 @@
 @charset "utf-8"; 
 /* CSS Document */
 /* CSS Reset Pack*/
-@import url("//site-assets.fontawesome.com/releases/v6.2.1/css/all.css");
+@import url("../fontawesome/css/all.css");
 @import url("//fonts.googleapis.com/earlyaccess/notosanskr.css");
 @import url("//fonts.googleapis.com/earlyaccess/nanumgothic.css");
 html{font-size: 1px;}
@@ -198,6 +198,7 @@ img.lazy{ display:none;}
 .icotech{display: inline-flex;justify-content: center;border-radius:10rem; padding:2rem 5rem 3rem 5rem;margin: 1rem 3rem 1rem 0rem;color:#FFF; font-size:10rem; line-height:8rem;font-family:'Tahoma';background: #93533c;border: #763b26 solid 1rem; cursor:default;}
 .icotech+.icotech{/* margin-left: 4rem; */}
 .icotech.vue{ background:#41b883; border-color:#41b883;text-shadow:#41b883 1rem 1rem;}
+.icotech.next{background: #438ca1;border-color:#438ca1;text-shadow:#438ca1 1rem 1rem;}
 .icotech.react{background: #438ca1;border-color:#438ca1;text-shadow:#438ca1 1rem 1rem;}
 .icotech.html{ background:#b8d650; border-color:#aac647;text-shadow:#abc74a 1rem 1rem;}
 .icotech.css{ background:#f09835; border-color:#dc8829;text-shadow:#d7882f 1rem 1rem;}
