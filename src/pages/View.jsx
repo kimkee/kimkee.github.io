@@ -52,7 +52,7 @@ export default function View() {
           <div className="phd">
             <div className="inr">
               <h1 className="ptit">{data[idx].tits}</h1>
-              <button type="button" className="btn-pop-close"  onClick={ () => { navigate(-1) } }><i className="fa-regular fa-xmark"></i></button>
+              <button type="button" className="btn-pop-close"  onClick={ () => { navigate(-1) } }><i className="fa-solid fa-xmark"></i></button>
             </div>
           </div>
           <div className="pct">
@@ -61,7 +61,7 @@ export default function View() {
               <div className="pbox">
                 <div className="ss">
                 { data[idx].link 
-                  ? <a href={data[idx].link} target="_blank" className="pic"><i class="fa-solid fa-up-right-from-square"></i><ImgScr /></a> 
+                  ? <a href={data[idx].link} target="_blank" className="pic"><i className="fa-solid fa-up-right-from-square"></i><ImgScr /></a> 
                   : <div className="pic"><ImgScr /></div>
                 }
                 </div>

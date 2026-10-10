@@ -3,7 +3,9 @@ export default  function renderTech({pjt}){
 
 	const skcls = {
 		"VUE": "icotech vue",
+		"Supabase": "icotech vue",
 		"REACT": "icotech react",
+		"NEXT": "icotech next",
 		"HTML": "icotech html",
 		"CSS": "icotech css",
 		"SASS": "icotech css",
