@@ -5,6 +5,25 @@
     "puix": [
         {
             "hide": false,
+            "tits": "롯데카드",
+            "date": "2023.01 ~ 2025.12",
+            "plce": "롯데카드",
+            "tech": ["HTML", "JS", "CSS" ],
+            "imgs": "img/ss/ssDigiloca.jpg",
+            "urls": "",
+            "link": ""
+        },
+        {
+            "hide": false,
+            "tits": "KB금융그룹 경쟁력강화",
+            "date": "2022.05 ~ 2022.09",
+            "plce": "KB",
+            "tech": [ "HTML", "CSS", "JS", "Mobile" ],
+            "imgs": "img/ss/ssKbstar.jpg",
+            "urls": ""
+        },
+        {
+            "hide": false,
             "tits": "NEXTIO",
             "date": "2023.01 ~ 2023.03",
             "plce": "Toy Project",
@@ -22,25 +41,6 @@
             "imgs": "img/ss/ssVue.jpg",
             "urls": "https://kimkee.github.io/vue/",
             "link": "https://kimkee.github.io/vue/"
-        },
-        {
-            "hide": false,
-            "tits": "롯데카드",
-            "date": "2023.01 ~ 2025.12",
-            "plce": "롯데카드",
-            "tech": ["HTML", "JS", "CSS" ],
-            "imgs": "img/ss/ssDigiloca.jpg",
-            "urls": "",
-            "link": ""
-        },
-        {
-            "hide": false,
-            "tits": "KB금융그룹 경쟁력강화",
-            "date": "2022.05 ~ 2022.09",
-            "plce": "KB",
-            "tech": [ "HTML", "CSS", "JS", "Mobile" ],
-            "imgs": "img/ss/ssKbstar.jpg",
-            "urls": ""
         },
         {
             "tits": "빗썸거래지원",
